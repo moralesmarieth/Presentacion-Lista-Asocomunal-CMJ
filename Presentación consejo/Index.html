@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación Jóvenes ASOCOMUNAL Roldanillo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            let currentSlide = 0;
+
+            const updateSlide = () => {
+                slides.forEach((slide, index) => {
+                    slide.style.display = (index === currentSlide) ? 'flex' : 'none';
+                    // Opcional: Añadir una clase para animaciones
+                    if (index === currentSlide) {
+                        slide.classList.add('active');
+                    } else {
+                        slide.classList.remove('active');
+                    }
+                });
+            };
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight' || e.key === ' ') {
+                    currentSlide = (currentSlide + 1) % slides.length;
+                } else if (e.key === 'ArrowLeft') {
+                    currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+                }
+                updateSlide();
+            });
+
+            updateSlide(); // Mostrar la primera diapositiva al cargar
+        });
+    </script>
+</head>
+<body>
+
+    <section class="slide slide-1 active">
+        <div class="content">
+            <div class="header-slide1">
+                <h1><strong>¡Grandes por Elección!</strong> 🗳️</h1>
+                <img src="./assets/logo_GXE.png" alt="Logo Grandes x Elección" class="logo-elecciones">
+            </div>
+            <h2>Jóvenes de <strong>ASOCOMUNAL</strong>: Roldanillo</h2>
+            <div class="info-cmj">
+                <h3>Consejos Municipales de Juventud (CMJ)</h3>
+                <ul>
+                    <li><strong>¿Quiénes votan?</strong> Jóvenes entre 14 y 28 años.</li>
+                    <li><strong>Fecha de Elección (General):</strong> 19 de octubre de 2025.</li>
+                    <li><strong>Funcionamiento:</strong> Son mecanismos autónomos de participación, concertación, vigilancia y control de la gestión pública.</li>
+                    <li><strong>Beneficios de Votar:</strong>
+                        <ul>
+                            <li>Descuentos del 10% en el valor de la matrícula en Instituciones de Educación Superior públicas.</li>
+                            <li>Descuentos del 10% en el valor del trámite de pasaporte.</li>
+                            <li>Prelación en caso de empate en concursos públicos (cargos de carrera con el Estado).</li>
+                            <li>1 día compensatorio o 20 horas de servicio social estudiantil para jurados de votación (14-28 años).</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <p class="instruccion">Usa las flechas del teclado para navegar</p>
+        </div>
+    </section>
+
+    <section class="slide slide-2">
+        <div class="content">
+            <h2>¿Quiénes Somos? 🤝</h2>
+            <div class="somos-grid">
+                <div class="texto">
+                    <p>Somos jóvenes de la <strong>Asamblea Popular de Roldanillo</strong>, nacidos del estallido social de 2021.</p>
+                    <p>Nos articulamos con <strong>ASOCOMUNAL</strong>, quienes nos entregan su aval. Somos el #02 en el tarjetón. <p> Compartimos principios de <strong>organización comunitaria, autonomía y compromiso</strong> con el tejido social.</p>
+                    <p>No respondemos a partidos políticos. Trabajamos desde la <strong>horizontalidad, el consenso y la autogestión</strong>.</p>
+                    <p>Nuestra meta es un Roldanillo <strong>más justo, participativo y digno</strong>.</p>
+                </div>
+                <div class="logo-container">
+                    <img src="./assets/logo_lista.jpg" alt="Logo ASOCOMUNAL Roldanillo" class="logo large-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide slide-5">
+        <div class="content">
+            <h2>Nuestros Proyectos ✊</h2>
+            <div class="proyectos-grid">
+                <div class="proyecto-item">
+                    <h3>Somos Chicharras: Espacios seguros para chicas</h3>
+                    <p>Una colectiva feminista que reúne a mujeres, personas OSIGD y hombres en deconstrucción. Creamos un espacio seguro de solidaridad y cuidado.</p>
+                    <p><strong>Acciones:</strong> Realizamos murales, charlas, conmemoraciones del 8M y 25N, talleres sobre feminismo y derechos humanos.</p>
+                </div>
+                <div class="proyecto-item">
+                    <h3>No + Silencio: Rock y Resistencia</h3>
+                    <p>Es el concierto de Rock, Hardcore y Metal más importante de Roldanillo, adoptado como conmemoración del estallido social desde 2021.</p>
+                    <p>Por su escenario han pasado más de 50 bandas. Usamos la música como un altavoz para denunciar la violencia y el asesinato de líderes sociales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide slide-6">
+        <div class="content">
+            <h2>Nuestros Proyectos 🎤</h2>
+            <div class="proyectos-grid">
+                <div class="proyecto-item">
+                    <h3>Slam Poético: </h3>
+                    <p>Una competencia de poesía de autoría propia.</p>
+                    <p>Hemos realizado tres versiones con más de 60 poetas participantes, consolidando un espacio para jóvenes escritores interesados en la poesía como herramienta de transformación social.</p>
+                </div>
+                <div class="proyecto-item">
+                    <h3>Rap x Amor: Cultura Urbana</h3>
+                    <p>Un festival que combina freestyle, hip hop y cultura urbana con muestras deportivas como parkour, BMX y calistenia.</p>
+                    <p>En dos ediciones, han participado 11 artistas urbanos y decenas de jóvenes, abriendo escenarios para quienes han sido históricamente excluidos.</p>
+                </div>
+            </div>
+            <p class="instruccion">Fin de la presentación. Usa las flechas para navegar.</p>
+        </div>
+    </section>
+
+    <section class="slide slide-3">
+        <div class="content">
+            <h2>Diagnóstico: Nuestras Realidades 🧠</h2>
+            <p>Sabemos que las juventudes enfrentan desafíos estructurales:</p>
+            <ul class="problemas">
+                <li><strong>Falta de empleo digno</strong> y limitado acceso a formación artística y cultural.</li>
+                <li><strong>Escasa participación efectiva</strong> en decisiones públicas.</li>
+                <li><strong>Violencias basadas en género</strong> y deterioro ambiental.</li>
+                <li>Desconexión entre la agenda institucional y las <strong>realidades juveniles</strong>.</li>
+            </ul>
+            <p class="destacado">👉 Proponemos un <strong>diagnóstico participativo y territorial</strong> durante el primer mes para construir un plan de acción real y actualizado.</p>
+        </div>
+    </section>
+
+    <section class="slide slide-4">
+        <div class="content">
+            <h2>Nuestra Propuesta: Ejes de Trabajo 🛠️</h2>
+            <div class="grid-ejes">
+                <div>
+                    <h3>1. <strong>Participación y Liderazgo</strong></h3>
+                    <p>Talleres de formación, gestión de proyectos y creación de <strong>mesas temáticas</strong>.</p>
+                    <h3>2. <strong>Cultura y Deporte</strong></h3>
+                    <p>Organización de festivales y <strong>recuperación de espacios públicos</strong>.</p>
+                </div>
+                <div>
+                    <h3>3. <strong>Educación y DDHH</strong></h3>
+                    <p>Campañas sobre derechos, prevención de violencia, <strong>salud mental</strong> y sexualidad.</p>
+                    <h3>Objetivo General</h3>
+                    <p>Promover la participación activa de los jóvenes en la vida política, social y cultural de Roldanillo.</p>
+                </div>
+            </div>
+            
+            <table class="cronograma">
+                <thead>
+                    <tr><th>Mes</th><th>Actividad Principal</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>Noviembre</strong></td><td>Diagnóstico participativo y mapeo de actores</td></tr>
+                    <tr><td><strong>Diciembre</strong></td><td>Talleres de liderazgo y participación</td></tr>
+                    <tr><td><strong>Abril</strong></td><td>Festival cultural juvenil</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+<section class="slide slide-7">
+        <div class="content">
+            <h2>¡Síguenos y Apóyanos! 📲</h2>
+            <p>Encuentra más sobre nosotros y nuestros procesos en redes sociales:</p>
+            <div class="redes-grid">
+                <a href="https://www.instagram.com/juventudesroldanillo" target="_blank" class="red-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+                    <span>@juventudesroldanillo</span>
+                </a>
+                <a href="https://www.instagram.com/asambleapopularroldanillo" target="_blank" class="red-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+                    <span>@asambleapopularroldanillo</span>
+                </a>
+                <a href="https://www.instagram.com/somoschicharras" target="_blank" class="red-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+                    <span>@somoschicharras</span>
+                </a>
+            </div>
+            <div class="info-tarjeton">
+                <p>¡Y recuerda!</p>
+                <h3>Nos encuentras con el número</h3>
+                <span class="numero-tarjeton">#02</span>
+                <p>en el tarjetón.</p>
+            </div>
+            <p class="instruccion">Fin de la presentación. Usa las flechas para navegar.</p>
+        </div>
+    </section>
+</body>
+</html>
